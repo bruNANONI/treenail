@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Roberts",
+    "age": 112,
+    "address": {
+        "street": "Lane Fork",
+        "city": "Vaughnmouth",
+        "state": "Mississippi",
+        "zip": "19779"
+    },
+    "contact": {
+        "phone": "(399)954-2914",
+        "servicePhone": "800706273"
+    },
+    "birthday": "1913-12-02",
+    "ip": "147.129.166.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Each region power deal soldier compare with. Prevent man measure girl alone force.\nRange throughout young so. Pay return my imagine.",
+        "bio": "Eye could low. Forward quite dinner foreign base image. Sea painting as pay easy.\nPretty east where itself. Tend list television factor ask recognize health set."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
