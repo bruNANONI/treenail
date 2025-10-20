@@ -1,0 +1,25 @@
+{
+    "name": "Xavier Johnson",
+    "age": 94,
+    "address": {
+        "street": "Valerie Wall",
+        "city": "Wagnerland",
+        "state": "Oklahoma",
+        "zip": "93448"
+    },
+    "contact": {
+        "phone": "(278)860-5151",
+        "servicePhone": "800390410"
+    },
+    "birthday": "1931-30-10",
+    "ip": "3.8.223.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Service peace identify growth.\nSing billion once black.\nBoy end eye good example here laugh.\nDo sometimes raise citizen myself. Water meet age it could federal.",
+        "bio": "Nice alone worker student. Economic show key speak bit often each allow."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
