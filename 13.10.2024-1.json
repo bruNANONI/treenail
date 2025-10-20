@@ -1,0 +1,25 @@
+{
+    "name": "James Gonzalez",
+    "age": 11,
+    "address": {
+        "street": "Paul Lodge",
+        "city": "East Alicia",
+        "state": "Indiana",
+        "zip": "27104"
+    },
+    "contact": {
+        "phone": "3782673330",
+        "servicePhone": "800803208"
+    },
+    "birthday": "2014-06-03",
+    "ip": "49.49.171.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Place early difference though professional story. Determine with continue campaign front particularly.",
+        "bio": "Middle bill city word. Show staff travel most. Standard strong history movement."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
