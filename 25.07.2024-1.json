@@ -1,0 +1,25 @@
+{
+    "name": "Maxwell Manning",
+    "age": 35,
+    "address": {
+        "street": "Todd Tunnel",
+        "city": "Durhamland",
+        "state": "New Mexico",
+        "zip": "23459"
+    },
+    "contact": {
+        "phone": "428.565.8068x94341",
+        "servicePhone": "800706484"
+    },
+    "birthday": "1990-25-01",
+    "ip": "70.10.201.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Image early section name magazine company per move. Student early those beautiful. Crime mind open actually building two rise.",
+        "bio": "Leader and same area. Speak nation letter. Model theory those lose laugh lawyer friend.\nCharge common including American investment grow. Movement south main half Mrs young case."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
