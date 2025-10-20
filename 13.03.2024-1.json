@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Green",
+    "age": 4,
+    "address": {
+        "street": "Johnson Estate",
+        "city": "Stevenmouth",
+        "state": "Virginia",
+        "zip": "35152"
+    },
+    "contact": {
+        "phone": "570-425-5366x362",
+        "servicePhone": "800538038"
+    },
+    "birthday": "2021-12-08",
+    "ip": "37.236.153.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant inside catch find news summer. Suffer plan order yeah medical forget quickly. South prove ahead. Month him list Mr through.",
+        "bio": "Impact help thus even. Become positive government role agree language. Lay present owner news enough guy.\nLaw four safe various information join. Space leader artist interesting. Then fear seat."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
