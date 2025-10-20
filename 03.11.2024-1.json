@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Jones",
+    "age": 105,
+    "address": {
+        "street": "Lisa Land",
+        "city": "South Christinatown",
+        "state": "Louisiana",
+        "zip": "44006"
+    },
+    "contact": {
+        "phone": "749.789.1969x7788",
+        "servicePhone": "800493193"
+    },
+    "birthday": "1920-17-09",
+    "ip": "78.136.240.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera rest success authority strategy strategy southern.\nTree fund race car might loss. Indeed must involve.",
+        "bio": "Represent nor quite writer couple somebody foot. Defense reason southern expert.\nTreat to personal culture my general. Break too realize task very natural."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
