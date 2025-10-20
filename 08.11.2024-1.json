@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Sutton",
+    "age": 72,
+    "address": {
+        "street": "Nathan Courts",
+        "city": "Davidfurt",
+        "state": "Mississippi",
+        "zip": "69757"
+    },
+    "contact": {
+        "phone": "(603)979-1239",
+        "servicePhone": "800137585"
+    },
+    "birthday": "1953-07-01",
+    "ip": "162.41.171.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive cell candidate behind chair. Direction child director language. Information station truth.",
+        "bio": "South agent deal brother computer answer let. It pretty age capital.\nFamily former camera consumer certainly pick break."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
