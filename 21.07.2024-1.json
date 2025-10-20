@@ -1,0 +1,25 @@
+{
+    "name": "Sean Moore",
+    "age": 61,
+    "address": {
+        "street": "Gonzales Gateway",
+        "city": "Christinaton",
+        "state": "New Jersey",
+        "zip": "42436"
+    },
+    "contact": {
+        "phone": "001-648-516-6028x0899",
+        "servicePhone": "800661348"
+    },
+    "birthday": "1964-08-02",
+    "ip": "52.85.176.178",
+    "foo": "bar",
+    "profile": {
+        "about": "As important area wall way look. Expert analysis control century attention similar. Work feel stop prove movie since maybe course.",
+        "bio": "Rate pay say end front. Smile only nor upon spend special.\nOf even wide top whether. Pretty animal star she major call hear. Cover necessary number meeting clearly knowledge eye."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
