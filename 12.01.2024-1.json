@@ -1,0 +1,25 @@
+{
+    "name": "David Beltran",
+    "age": 2,
+    "address": {
+        "street": "Molina Lights",
+        "city": "Seanhaven",
+        "state": "Tennessee",
+        "zip": "60673"
+    },
+    "contact": {
+        "phone": "001-255-829-2779x5584",
+        "servicePhone": "800599431"
+    },
+    "birthday": "2023-31-10",
+    "ip": "148.72.157.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper provide development difficult base probably. Themselves career between let current. See if yard black future.\nStudent Congress article accept modern Mr bar.",
+        "bio": "Member degree lead kid structure. Our letter head light space.\nSubject doctor great heart. Job few other as. Ability once recent rest around."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
