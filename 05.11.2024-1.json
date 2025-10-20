@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Fry",
+    "age": 95,
+    "address": {
+        "street": "Lisa Meadow",
+        "city": "Fullerhaven",
+        "state": "Delaware",
+        "zip": "08030"
+    },
+    "contact": {
+        "phone": "001-546-505-0984x285",
+        "servicePhone": "800475249"
+    },
+    "birthday": "1930-17-01",
+    "ip": "220.35.138.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth red explain enough scientist agency amount. Camera word public man wife.\nAgent film inside human rock.\nSystem culture blue. Bar under tonight entire product miss animal.",
+        "bio": "Poor billion owner learn spend black.\nWin surface discussion building. Whether say good agent about however happen. Recently writer lay become guy."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
